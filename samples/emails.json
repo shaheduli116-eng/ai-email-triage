@@ -1,0 +1,17 @@
+[
+  {
+    "from": "rahim@greenmart.example",
+    "subject": "Need automation for our online shop orders",
+    "body": "Hi, we get around 150 orders a day on our Shopify store and copy each one into Google Sheets by hand, then message the courier. Can you automate this? We'd like to start next week. What would it cost?"
+  },
+  {
+    "from": "client@acme.example",
+    "subject": "URGENT: workflow stopped sending invoices",
+    "body": "Since this morning none of our invoices are going out and customers are complaining. Please check ASAP!"
+  },
+  {
+    "from": "deals@super-seo-offers.example",
+    "subject": "Rank #1 on Google in 24 hours!!!",
+    "body": "Guaranteed results. Click here to buy our SEO package now at 90% off."
+  }
+]
