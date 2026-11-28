@@ -1,0 +1,20 @@
+{
+  "name": "ai-email-triage",
+  "version": "1.0.0",
+  "description": "Webhook service that classifies, prioritizes and drafts replies to emails with Claude AI",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/demo.js"
+  },
+  "keywords": ["automation", "ai", "claude", "email", "n8n", "make", "zapier"],
+  "author": "Shahedul Islam",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  }
+}
